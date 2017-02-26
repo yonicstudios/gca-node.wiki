@@ -1,4 +1,3 @@
-# Basic usage
 These are examples of how to use gca-node in different contexts/languages.
 ## Javascript
 ```javascript
