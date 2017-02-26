@@ -67,30 +67,40 @@ Gets formatted information about the status of the adapter.
 
 ## Unload()
 Releases the interface so that it can be used by other applications.
+
 **To become obsolete in gca-node 2.x**
+
 * Returns 0 if successful.
 * Returns any other value associated with the libusb API referring to interface releasing otherwise.
 
 ## Release(Adapter)
 Releases the interface of the selected Adapter so that it can be used by other applications.
+
 **Upcoming in gca-node 2.x**
+
 * Returns 0 if successful.
 * Returns an InterfaceReleaseError code value otherwise.
 
 ## Stop()
-Closes the Nintendo&reg; Wii U GameCube&trade; Adapter so that it can be safely unplugged. Returns 0 if succesful.
+Closes the Nintendo&reg; Wii U GameCube&trade; Adapter so that it can be safely unplugged.
+
 **To become obsolete in gca-node 2.x**
+
 * Returns 0 if successful.
 * Returns any other value associated with the libusb API referring to closing a device otherwise.
 
 ## Close(Adapter)
 Closes a selected Nintendo&reg; Wii U GameCube&trade; Adapter so that it can be safely unplugged.
+
 **Upcoming in gca-node 2.x**
+
 * Returns 0 if successful.
 * Returns an AdapterCloseError code value otherwise.
 
 ## CloseAll(Adapters)
 Closes all the Nintendo&reg; Wii U GameCube&trade; Adapter within the `Adapters` array so that they can be safely unplugged.
+
 **Upcoming in gca-node 2.x**
+
 * Returns an array of 0s if successful.
 * Returns an array with AdapterCloseError code values otherwise.
