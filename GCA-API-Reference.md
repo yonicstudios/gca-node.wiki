@@ -1,4 +1,3 @@
-# GameCube Adapter API
 GCA-Node and [GCA+](https://github.com/yonicstudios/gca-plus) share the same **GCA API**, although they have some minor differences.
 
 ## Setup()
