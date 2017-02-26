@@ -7,7 +7,8 @@ var gca_node = require('path\to\gca-node.node');
 // If more than 0 Adapters have been found, continue
 if(gca_node.Setup()>0) {
     // Claim the interface of the adapter.
-    // We will assign it to a variable to check if it was succesfully claimed later on.
+    // We will assign it to a variable to check if it was 
+    // succesfully claimed later on.
     var interface_claimed = gca_node.Load();
 }
 ```
@@ -108,7 +109,7 @@ stop_adapter = ->
         ###
         throw new Error "UnloadError #{code}"
     ###
-    We don't want this Coffescript function to have
+    We don't want this Coffeescript function to have
     any unexpected return values,
     so we explicitely return nothing.
     ###
