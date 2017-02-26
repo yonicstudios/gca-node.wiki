@@ -19,7 +19,7 @@ Claims the interface of the Adapter to be used on the NodeJS application.
 ## Claim(Adapter)
 Claims the interface of the selected Adapter to be used on your NodeJS application.
 
-**Upcoming in gca-node 2.x and gca+ 2.x**
+**Upcoming in gca-node 2.x**
 
 * Returns 0 if an interface has been succesfully claimed.
 * Returns an InterfaceClaimError code value otherwise.
