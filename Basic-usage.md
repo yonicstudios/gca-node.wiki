@@ -1,7 +1,7 @@
 These are examples of how to use gca-node in different contexts/languages.
 ## Javascript
 ```javascript
-var gca_node = require('path\to\gca-node.node');
+var gca_node = require('path/to/gca-node.node');
 // Find and open the first adapter in your computer. 
 // If more than 0 Adapters have been found, continue
 if(gca_node.Setup()>0) {
@@ -55,7 +55,7 @@ var stop_adapter = function() {
 
 ## Coffeescript
 ```coffee
-gca_node = require 'path\to\gca-node.node'
+gca_node = require 'path/to/gca-node.node'
 ###
 Find and open the first adapter in your computer. 
 If more than 0 Adapters have been found, continue
