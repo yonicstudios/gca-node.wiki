@@ -1,6 +1,6 @@
 GCA-Node and [GCA+](https://github.com/yonicstudios/gca-plus) share the same **GCA API**, although they have some minor differences.
 
-This version of GCA API was designed to make the procedures simpler and reduce the amount of functions.
+This version of GCA API, to be released on gca-node 2.x, was designed to make the procedures simpler and reduce the amount of functions.
 [GCA-JS](https://github.com/yonicstudios/gca-js) uses an asynchronous version of this API.
 
 ## GetAdaptersList()
