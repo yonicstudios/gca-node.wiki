@@ -1,5 +1,7 @@
 GCA-Node and [GCA+](https://github.com/yonicstudios/gca-plus) share the same **GCA API**, although they have some minor differences.
 
+**This version of the API will become obsolete in gca-node 2.x**
+
 ## Setup()
 Detects all Nintendo&reg; Wii U GameCube&trade; Adapter connected in your computer, and selects the first one detected.
 
