@@ -51,7 +51,6 @@ Returns a list of 37 bytes in binary format about the adapter's current state (9
 Processes the data obtained in a formatted object form.
 
 * Returns an Object in GCA-Node
-* Returns a ControllerStatus object in GCA+
 
 ## CheckRumble(adapter,data)
 Sends a rumble command to the adapter to toggle the rumble on all controllers of the adapter.
